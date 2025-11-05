@@ -1,38 +1,33 @@
-# frontend
+Frontend
 
-This template should help get you started developing with Vue 3 in Vite.
+Vue.js 3 (Composition API)
 
-## Recommended IDE Setup
+Vite
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Vue Router
 
-## Recommended Browser Setup
+Axios (requisições HTTP)
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+TailwindCSS (estilização moderna e responsiva)
 
-## Customize configuration
+Vue Toast Notification (alertas visuais de sucesso e erro)
 
-See [Vite Configuration Reference](https://vite.dev/config/).
 
-## Project Setup
+Tela de Agendamento de Transferência
 
-```sh
-npm install
-```
+Campos validados com máscara e limite de caracteres
 
-### Compile and Hot-Reload for Development
+Feedback visual com toasts de sucesso e erro
 
-```sh
-npm run dev
-```
+Estilização com TailwindCSS
 
-### Compile and Minify for Production
+Tela de Extrato de Agendamentos
 
-```sh
-npm run build
-```
+Tabela estilizada com hover, sombras e responsividade
+
+Exibição de ID, contas, valor, taxa e status
+
+Paginação simples (próxima / anterior)
+
+configurar arquivo .env: VITE_API_BASE_URL=http://localhost:8080/api/v1
+banco h2: http://localhost:8080/h2-console
